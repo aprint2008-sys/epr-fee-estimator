@@ -1,6 +1,6 @@
 # EPR Fee Estimator
 
-Estimate annual packaging EPR fees across Germany, France, Spain, Italy, Netherlands, Austria and Poland by material and weight, so you can see which countries are worth selling in before you register.
+Estimate annual packaging EPR fees by material and weight for Germany, the Netherlands and Austria, so you can see what registration and licensing come to before you commit to a market.
 
 Use it free: https://greatideahub.com/tools/packaging-fee-estimator/
 
